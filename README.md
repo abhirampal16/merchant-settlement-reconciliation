@@ -1,6 +1,6 @@
 # Merchant Settlement Reconciliation
 
-A dbt proof harness that reconciles merchant settlement events to NetSuite Merchant Payable (GL account 2100) by posting date, legal entity, and currency. Uses DuckDB and synthetic seed data so reviewers can run the full pipeline locally without cloud warehouse credentials.
+A dbt proof harness that reconciles merchant settlement events to NetSuite Merchant Payable (GL account 2100) by posting date, legal entity, and currency. Uses DuckDB and synthetic seed data to run the full pipeline locally without warehouse credentials.
 
 > **Note:** This is a reproducible proof of reconciliation logic, not a production deployment. The models are production-shaped (incremental merge, evidence hashing, audit lineage) but run against synthetic data on DuckDB. Production targets Snowflake with CDC source ingestion.
 
